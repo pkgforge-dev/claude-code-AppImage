@@ -7,9 +7,8 @@
 [![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/claude-code-AppImage)](https://github.com/pkgforge-dev/claude-code-AppImage/releases/latest)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0de7bd75-fd58-44f0-ba5f-74bad7261a3b" width="128" />
+  <img src="https://github.com/user-attachments/assets/260ddefb-a3f1-4e5c-bfff-48fb527a4e48" width="128" />
 </p>
-
 
 | Latest Stable Release | Upstream URL |
 | :---: | :---: |
